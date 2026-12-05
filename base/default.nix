@@ -1,6 +1,6 @@
 {
   imports = [
-    ./service
+    ./services
     ./nixos
     ./desktop
   ];
